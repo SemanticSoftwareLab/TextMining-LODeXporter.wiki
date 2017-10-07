@@ -1,4 +1,4 @@
-# TextMining-LODeXporter
+# TextMining-LODeXporter Wiki
 
 The LODeXporter is a GATE component that can export NLP annotations directly to a triplestore, with configurable vocabularies, for use in LOD applications. 
 
@@ -6,9 +6,9 @@ The LODeXporter is a GATE component that can export NLP annotations directly to 
 
 To compile LODeXporter, you need a JDK (min. version 8), ant, and ivy. The default `ant` target generates the plugin, `LODeXporter.jar`, as well as the Javadoc documentation. The `ant test` target runs the JUnit tests.
 
-## Using
+## Running
 
-Load the LODeXporter PR through GATE's plugin manager. When creating a new PR, you can set the following parameters:
+Load the LODeXporter PR through GATE's plugin manager (for details on working with GATE PRs, please refer to the [GATE User Guide](https://gate.ac.uk/sale/tao/split.html)). When creating a new LODeXporter PR, you can set the following parameters:
 
 * **Initialization Parameters:**
    + `mappingFile`: The file containing the RDF mapping rules for transforming annotations to triples
@@ -21,3 +21,7 @@ Load the LODeXporter PR through GATE's plugin manager. When creating a new PR, y
     + `inputASName`: the AnnotationSet to export
     + `customURI`: customURI
     + `exportFilePath`: output file for triples (when not using TDB-based export, see `rdfStoreDir` above)
+
+
+## Quick Start Guide
+For a basic example on using LODeXporter to generate triples from a document, start by loading GATE's ANNIE pipeline. Load the LODeXporter and add it to the end of the pipeline, using the provided default values. It will export some of the annotations in a text (e.g., _Person_) to the output triple file (`/tmp/lodexport.nq` by default). 

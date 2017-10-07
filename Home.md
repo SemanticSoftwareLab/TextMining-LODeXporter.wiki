@@ -20,8 +20,8 @@ Load the LODeXporter PR through GATE's plugin manager (for details on working wi
 * **Run-Time Parameters:**
     + `inputASName`: the AnnotationSet to export
     + `customURI`: customURI
-    + `exportFilePath`: output file for triples (when not using TDB-based export, see `rdfStoreDir` above)
+    + `exportFilePath`: output directory for generated triple files in N-Quads format (".nq") (only when not using TDB-based export, see `rdfStoreDir` above)
 
 
 ## Quick Start Guide
-For a basic example on using LODeXporter to generate triples from a document, start by loading GATE's ANNIE pipeline. Load the LODeXporter and add it to the end of the pipeline, using the provided default values. It will export some of the annotations in a text (e.g., _Person_) to the output triple file (`/tmp/lodexport.nq` by default). 
+For a basic example on using LODeXporter to generate triples from a document, start by loading GATE's ANNIE pipeline. Load the LODeXporter and add it to the end of the pipeline, using the provided default values. It will export some of the annotations in a text (e.g., _Person_) to the output triple file (`/tmp/<sessionID>.nq` by default). 
